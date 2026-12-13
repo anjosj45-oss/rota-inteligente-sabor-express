@@ -1,0 +1,12 @@
+
+origem,destino,distancia_km,mao_unica
+RESTAURANTE,A,2.4,nao
+RESTAURANTE,B,3.0,nao
+A,B,1.8,nao
+A,C,3.2,nao
+A,E,2.5,nao
+B,C,2.1,nao
+B,D,4.0,nao
+C,D,2.3,nao
+C,E,1.5,nao
+D,E,1.2,nao

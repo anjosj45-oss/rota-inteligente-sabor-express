@@ -1,0 +1,10 @@
+
+pedido_id,no_id,janela_entrega,prioridade
+P001,A,12:00-12:30,alta
+P002,B,12:00-12:30,media
+P003,C,12:30-13:00,alta
+P004,D,12:30-13:00,baixa
+P005,E,13:00-13:30,media
+P006,A,13:00-13:30,baixa
+P007,C,13:00-13:30,alta
+P008,B,13:30-14:00,media
